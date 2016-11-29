@@ -1,4 +1,4 @@
-# Controls
+# Control
 A Control is the smalles unit of interaction with the UI; it currently comes in two flavors: 
 * Controls
 * ControlContainers
