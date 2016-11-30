@@ -1,4 +1,3 @@
-# State
 A [[Control]] has 4 States, which affect its [[Appearance|Appearance]] and potentially its response to input:
 * **Normal** - the default state; it's how it looks when at rest and is not currently being interacted with in any way.
 * **Hover** - once the mouse goes inside the Control's area, its status changes to Hover. Again, there shouldn't be anything else happening other than using another kind of visual representation.
