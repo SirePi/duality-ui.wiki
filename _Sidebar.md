@@ -23,6 +23,6 @@
 * [[StackPanel|StackPanel]]
 
 ## Dressing your controls
-[[Skin]]
-[[Template]]
-[[Appearance]]
+* [[Skin]]
+* [[Template]]
+* [[Appearance]]
