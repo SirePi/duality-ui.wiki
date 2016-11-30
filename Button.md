@@ -1,4 +1,3 @@
-# Button
 A Button is, simply, a button. **Derives from** [[Control]]
 
 In addition to the Control's base properties and delegates, it also exposes:
