@@ -10,7 +10,7 @@ It exposes a number of properties, the most useful ones being the following:
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Appearance** - the [[Appearance]] of the Control.
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **TemplateName** - it's used in combination with a [[Skin]], and determines its Appearance and configuration. If not set, the Control will look for a template with the same name as its Type's Name.
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Status** - the [[State]] of the Control
-* ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Visibility** - the visibility state of the Control (Visible, Hidden, Collapsed). A Collapsed control takes no space.
+* ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Visibility** - the visibility state of the Control (**Visible**, **Hidden**, **Collapsed**). A Collapsed control takes no space.
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Tag** - a generic Object tag property, useful for keeping additional data.
 
 Then, there are the layout properties
