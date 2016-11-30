@@ -1,5 +1,5 @@
 # What is this
-YAUI is a simple (as in basic, no-fancy-functionalties-out-of-the-box) UI plugin for the Duality game framework.
+YAUI is a simple (as in basic, no-fancy-functionalties-out-of-the-box) UI plugin for the [Duality](http://duality.adamslair.net/) game framework.
 
 The UI is based on the concept of [[Controls|Control]] and [[Appearances|Appearance]].
 
