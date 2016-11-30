@@ -1,4 +1,4 @@
-A Button is, simply, a button. **Derives from** [[Control]]
+A Button is, simply, a button. **Derives from** [[Control]].
 
 In addition to the Control's base properties and delegates, it also exposes:
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Text** - the string to be displayed inside the button.
