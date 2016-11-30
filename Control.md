@@ -9,6 +9,7 @@ It exposes a number of properties, the most useful ones being the following:
 * **ActualSize** and **ActualPosition** are to be considered as read-only properties, although they are not. They are automatically recalculated each frame and represent the actual size and global position on screen of the Control.
 * **Name** - a custom Name for the Control, in case you need to identify it later.
 * **Appearance** - the [[Appearance]] of the Control.
+* **TemplateName** - it's used in combination with a [[Skin]], and determines its Appearance and configuration. If not set, the Control will look for a template with the same name as its Type's Name.
 * **Status** - the [[State]] of the Control
 * **Visibility** - the visibility state of the Control (Visible, Hidden, Collapsed). A Collapsed control takes no space.
 * **Tag** - a generic Object tag property, useful for keeping additional data.
