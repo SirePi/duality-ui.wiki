@@ -1,4 +1,4 @@
-A ToggleButton is a button that, when clicked, toggles between _Toggled_ and _(not)Toggled_ state. When _Toggled_, the button appears **Active**. **Derives from** [[Button]]
+A ToggleButton is a button that, when clicked, toggles between _Toggled_ and _(not)Toggled_ state. When _Toggled_, the button appears **Active**. **Derives from** [[Button]].
 
 In addition to the Button's base properties and delegates, it also exposes:
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Toggled** - indicates if the ToggleButton is currently in its Toggled status or not.
