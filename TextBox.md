@@ -1,4 +1,3 @@
-# TextBox
 A TextBox is a control that accepts keyboard input and is used to input short strings such as names and similar. **Derives from** [[Control]]
 
 In addition to the Control's base properties and delegates, it also exposes:
