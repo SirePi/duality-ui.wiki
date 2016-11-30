@@ -19,25 +19,15 @@ Then, there are the layout properties
 * **Docking** - it's used in combination with a DockPanel parent. It lets you set the Control's docking side, and affects its size and position.
 * **StretchToFill** - if set to _true_ (default value), lets the Control take all the available space in its assigned layout slot.
 
+In addition to properties, there are a number of virtual methods that can be overridden if needed:
+* **OnBlur** - when the Control loses the focus.
+* **OnFocus** - when the Control gains the focus.
+* **OnKeyboardKeyEvent** - when a Key was pressed or released while the Control was focused.
+* **OnMouseButtonEvent** - when a MouseButton was pressed or released while the Control was focused.
+* **OnMouseEnterEvent** - when the mouse enters the Control's area.
+* **OnMouseLeaveEvent** - when the mouse leaves the Control's area.
+* **OnUpdate** - called each frame
 
-## Controls
-Each of these derive from the base Control class, and provide input-based functionalities in a variety of flavors:
-* [[Button|Button]]
-* [[ToggleButton|ToggleButton]]
-* [[CheckButton|CheckButton]]
-* [[RadioButton|RadioButton]]
-* [[TextBox|TextBox]]
-* [[TextBlock|TextBlock]]
-* [[Separator|Separator]]
-* [[HorizontalScrollBar|HorizontalScrollBar]]
-* [[VerticalScrollBar|VerticalScrollBar]]
-* [[ProgressBar|ProgressBar]]
-* [[ListBox|ListBox]]
-
-## ControlContainers
-ControlContainers also derive from Control, but are specifically tailored to contain other Controls and layout them in the screen (even other ControlContainers, to create complex layouts).
-The ones currently available are
-* [[CanvasPanel|CanvasPanel]]
-* [[GridPanel|GridPanel]]
-* [[DockPanel|DockPanel]]
-* [[StackPanel|StackPanel]]
+Finally, there are a couple of delegates that can be used:
+* **FocusChangeHandler** - which is called when the Control gains or loses focus
+* **UpdateHandler** - which is called on each frame (same as OnUpdate, but less disruptive, as you can attach more than one handler)
