@@ -1,4 +1,3 @@
-# CheckButton
 A CheckButton is a button that, when clicked, toggles the presence of a specific glyph, used to indicate if the checkbutton is _Checked_ or _(not)Checked_. **Derives from** [[Button]].
 
 note: its behavior is is basically the same as the [[ToggleButton]], but it covers a slightly different niche in the UI world.
