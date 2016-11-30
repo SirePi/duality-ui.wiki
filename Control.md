@@ -14,7 +14,7 @@ It exposes a number of properties, the most useful ones being the following:
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Tag** - a generic Object tag property, useful for keeping additional data.
 
 Then, there are the layout properties
-* ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Cell** - it's used in combination with a GridPanel parent. It lets you set the Control's size and position inside a grid. Supports Row, Column, RowSpan and ColumnSpan
+* ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Cell** - it's used in combination with a GridPanel parent. It lets you set the Control's size and position inside a grid. Supports **Row**, **Column**, **RowSpan** and **ColumnSpan**
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Docking** - it's used in combination with a DockPanel parent. It lets you set the Control's docking side, and affects its size and position.
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **StretchToFill** - if set to _true_ (default value), lets the Control take all the available space in its assigned layout slot.
 
