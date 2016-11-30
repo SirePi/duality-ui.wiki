@@ -1,9 +1,10 @@
+## Info
 * [[Home]]
 * [[Control]]
 * [[State]]
 
 ## List of controls
-### Controls
+**Controls**
 * [[Button|Button]]
 * [[ToggleButton|ToggleButton]]
 * [[CheckButton|CheckButton]]
@@ -16,7 +17,7 @@
 * [[ProgressBar|ProgressBar]]
 * [[ListBox|ListBox]]
 
-### ControlContainers
+**ControlContainers**
 * [[CanvasPanel|CanvasPanel]]
 * [[GridPanel|GridPanel]]
 * [[DockPanel|DockPanel]]
