@@ -21,3 +21,5 @@
 * [[GridPanel|GridPanel]]
 * [[DockPanel|DockPanel]]
 * [[StackPanel|StackPanel]]
+
+## Dressing your controls
