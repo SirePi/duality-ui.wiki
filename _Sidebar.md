@@ -3,7 +3,7 @@
 * [[Control]]
 * [[State]]
 
-## Controls
+### Controls
 * [[Button|Button]]
 * [[ToggleButton|ToggleButton]]
 * [[CheckButton|CheckButton]]
