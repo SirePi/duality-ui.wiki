@@ -12,6 +12,7 @@
 * [[TextBox|TextBox]]
 * [[TextBlock|TextBlock]]
 * [[Separator|Separator]]
+* [[ScrollBar|ScrollBar]]
 * [[HorizontalScrollBar|HorizontalScrollBar]]
 * [[VerticalScrollBar|VerticalScrollBar]]
 * [[ProgressBar|ProgressBar]]
