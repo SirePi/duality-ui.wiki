@@ -1,5 +1,6 @@
-A Control is the smalles unit of interaction with the UI; it currently comes in two distinct flavors: 
+A Control is the smalles unit of interaction with the UI; it currently comes in three distinct flavors: 
 * **Controls**
+* **CompositeControls**
 * **ControlContainers**
 
 It exposes a number of properties, the most useful ones being the following:
