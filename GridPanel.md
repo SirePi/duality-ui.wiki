@@ -6,7 +6,7 @@ In addition to the ControlsContainer's base properties and delegates, it also ex
 
 ### Cell
 The **GridPanel.Cell** struct is used to set a Control's place and size inside a GridPanel. It exposes the following members:
-* ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Column** - the starting column's index (base 0, default 0).
-* ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Row** - the starting row's index (base 0, default 0).
+* ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Column** - the starting column's index (base 0, default _0_).
+* ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Row** - the starting row's index (base 0, default _0_).
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **ColumnSpan** - how many columns will the Control fill (default 1).
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **RowSpan** - how many rows will the Control fill (default 1).
