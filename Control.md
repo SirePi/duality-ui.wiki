@@ -1,7 +1,7 @@
 A Control is the smalles unit of interaction with the UI; it currently comes in three distinct flavors: 
 * **Controls**
-* **CompositeControls**
-* **ControlContainers**
+* **[[CompositeControls|CompositeControl]]**
+* **[[ControlsContainers|ControlsContainer]]**
 
 It exposes a number of properties, the most useful ones being the following:
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Size** - the *desired* size, in pixels, that the control should keep. It can change, depending on the configuration, and the kind of ControlContainer it is placed into and, in some cases, it can even be left to its default value.
