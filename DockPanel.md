@@ -18,4 +18,4 @@ The child Controls's Position and Size property are automatically recalculated a
 | **Top** | _[FS.Left, FS.Top]_ | _[FS.Width, Child.Height]_ |
 | **Bottom** | _[FS.Left, FS.Bottom - Child.Height]_ | _[FS.Width, Child.Height]_ |
 
-After each child Control has been added, the _FreeSpace_ available is recalculated, so that the order in which the children are added to the DockPanel affects their layout. The only exception is for the Center-docked child (of which there should be only one - no checks are made to enforce it), which is added last, to take up the remaining space.
+After each child Control has been added, the _FreeSpace_ available is recalculated; this means that the order in which the children are added to the DockPanel affects their layout. The only exception is for the Center-docked child (of which there should be only one - no checks are made to enforce it), which is added last, to take up the remaining space.
