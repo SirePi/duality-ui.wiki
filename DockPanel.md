@@ -14,7 +14,7 @@ The child Controls's Position and Size property are automatically recalculated a
 |:------- |:-------------- |:---------- |
 | **Center** | _[FreeSpace.Left, FreeSpace.Top]_ | _[FreeSpace.Width, FreeSpace.Height]_ |
 | **Left** | _[FreeSpace.Left, FreeSpace.Top]_ | _[Child.Width, FreeSpace.Height]_ |
-| **Right** | _[FreeSpace.Right - Child.Width, FreeSpace.Top]_ | _[Child.Width, FreeSpace.Height] |
+| **Right** | _[FreeSpace.Right - Child.Width, FreeSpace.Top]_ | _[Child.Width, FreeSpace.Height]_ |
 | **Top** | _[FreeSpace.Left, FreeSpace.Top]_ | _[FreeSpace.Width, Child.Height]_ |
 | **Bottom** | _[FreeSpace.Left, FreeSpace.Bottom - Child.Height]_ | _[FreeSpace.Width, Child.Height]_ |
 
