@@ -10,3 +10,5 @@ The **GridPanel.Cell** struct is used to set a Control's place and size inside a
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Row** - the starting row's index (base 0, default _0_).
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **ColumnSpan** - how many columns will the Control fill (default 1).
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **RowSpan** - how many rows will the Control fill (default 1).
+
+If the child Control's StretchToFill property is set to false, it will use both its Size dimensions, and will appear centered in the desired **Cell** slot.
