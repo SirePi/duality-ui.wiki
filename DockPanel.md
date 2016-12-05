@@ -36,6 +36,6 @@ The following images show the results of adding the same children in different o
 
 ---
 
-If the child Control's **StretchToFill** property is set to _false_, it will use both its **Size** dimensions, and will appear centered in the desired **Docking** slot, as shown in the following image for the **Red** block
+If the child Control's **StretchToFill** property is set to _false_, it will use both its **Size** dimensions, and will appear centered in the desired **Docking** slot, as shown in the following image for the **Red** block.
 
 ![image](https://github.com/SirePi/duality-ui/raw/master/wiki/dockPanel-example-3.png)
