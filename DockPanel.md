@@ -24,6 +24,7 @@ The child Controls's Position and Size property are automatically recalculated a
 
 After each child Control has been added, the _FreeSpace_ available is recalculated; this means that the order in which the children are added to the DockPanel affects their layout. The only exception is for the Center-docked child (of which there should be only one - no checks are made to enforce it), which is added last, to take up the remaining space.
 
+---
 
 The following images show the results of adding the same children in different order:
 
@@ -33,6 +34,7 @@ The following images show the results of adding the same children in different o
 | --- | --- |
 | ![image](https://github.com/SirePi/duality-ui/raw/master/wiki/dockPanel-example-1.png) | ![image](https://github.com/SirePi/duality-ui/raw/master/wiki/dockPanel-example-2.png) |
 
+---
 
 If the child Control's **StretchToFill** property is set to _false_, it will use both its **Size** dimensions, and will appear centered in the desired **Docking** slot, as shown in the following image for the **Red** block
 
