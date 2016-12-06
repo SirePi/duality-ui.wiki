@@ -5,28 +5,33 @@
 
 ## List of controls
 **Controls**
-* [[Button|Button]]
-* [[ToggleButton|ToggleButton]]
-* [[CheckButton|CheckButton]]
-* [[RadioButton|RadioButton]]
-* [[TextBox|TextBox]]
-* [[TextBlock|TextBlock]]
-* [[Separator|Separator]]
+* [[Button]]
+* [[ToggleButton]]
+* [[CheckButton]]
+* [[RadioButton]]
+* [[TextBox]]
+* [[TextBlock]]
+* [[Separator]]
 * [[HorizontalScrollBar|ScrollBar]]
 * [[VerticalScrollBar|ScrollBar]]
-* [[ProgressBar|ProgressBar]]
-* [[ListBox|ListBox]]
+* [[ProgressBar]]
+* [[ListBox]]
 
 **ControlContainers**
-* [[CanvasPanel|CanvasPanel]]
-* [[GridPanel|GridPanel]]
-* [[DockPanel|DockPanel]]
-* [[StackPanel|StackPanel]]
+* [[CanvasPanel]]
+* [[GridPanel]]
+* [[DockPanel]]
+* [[StackPanel]]
 
 ## Dressing your controls
 * [[Skin]]
 * [[Template]]
 * [[Appearance]]
+
+## Support classes
+* [[Border]]
+* [[Direction]]
+* [[Size]]
 
 ## Examples
 * ToDo
