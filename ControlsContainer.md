@@ -1,7 +1,7 @@
 A ControlContainer is a Control in charge of performing the layout of its children. **Derives from** [[Control]].
 
 In addition to the Control's base properties and delegates, it also exposes:
-* ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Margin** - A [[Border]] object that defines the margin of the ControlContainer .
+* ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Margin** - A [[Border]] object that defines the margin of the ControlContainer.
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **ChildrenArea** - _Readonly_ - returns the area of the ControlContainer available for children Controls.
 
 In order to add or remove children from the ControlContainer, the following methods are available:
