@@ -1,7 +1,7 @@
 The DockPanel layouts its child [[Controls|Control]] along its sides or in the center, according to each child's **Docking** property; loosely based upon  [Winform's Dock property](https://msdn.microsoft.com/en-us/library/system.windows.forms.control.dock(v=vs.110).aspx). **Derives from** [[ControlsContainer]].
 
-### Dock
-The **DockPanel.Dock** enumerator is used to set a Control's place and size inside a DockPanel. It allows the following values:
+### Docking
+The **Docking** enumerator is used to set a Control's place and size inside a DockPanel. It allows the following values:
 * **Center** - default value
 * **Left**
 * **Right**
