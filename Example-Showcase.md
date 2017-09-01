@@ -24,8 +24,8 @@ namespace Duality_
             GridPanel grid = new GridPanel()
             {
                 Docking = DockPanel.Dock.Left,
-                Rows = new float[] { .25f, .25f, .25f, .25f },
-                Columns = new float[] { .5f, .5f },
+                Rows = new float[] { "1*", "1*", "1*", "1*" },
+                Columns = new float[] { "1*", "1*" },
                 Margin = new Border(5),
                 Size = new Size(200)
             };
