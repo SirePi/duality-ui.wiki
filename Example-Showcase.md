@@ -18,39 +18,36 @@ namespace Duality_
     {
         protected override ControlsContainer CreateUI()
         {
+            this.IsFullScreen = true;
             DockPanel root = new DockPanel();
 
             // Grid: 4 rows, 2 columns
             GridPanel grid = new GridPanel()
             {
-                Docking = DockPanel.Dock.Left,
-                Rows = new float[] { "1*", "1*", "1*", "1*" },
-                Columns = new float[] { "1*", "1*" },
+                Docking = Dock.Left,
+                Rows = new string[] { "*", "*", "*", "*" },
+                Columns = new string[] { "*", "*" },
                 Margin = new Border(5),
                 Size = new Size(200)
             };
 
             // some grouped radiobuttons
-            for (int r = 0; r < grid.Rows.Length - 1; r++)
+            for (int r = 0; r < grid.Rows.Count() - 1; r++)
             {
-                for (int c = 0; c < grid.Columns.Length; c++)
+                for (int c = 0; c < grid.Columns.Count(); c++)
                 {
                     RadioButton rb = new RadioButton()
                     {
                         RadioGroup = "RadioGroup",
                         Text = String.Format("Radio/n@Cell {0},{1}", r, c),
-                        Cell = new GridPanel.Cell()
+                        Cell = new CellInfo()
                         {
                             Row = r,
                             Column = c
                         }
                     };
 
-                    // don't forget to clone the configuration when you want to set specific values
-                    // it's shared with all controls otherwise!
-                    rb.TextConfiguration = rb.TextConfiguration.Clone();
                     rb.TextConfiguration.Alignment = Alignment.Center;
-                    rb.GlyphConfiguration = rb.GlyphConfiguration.Clone();
                     rb.GlyphConfiguration.Alignment = Alignment.Top;
 
                     grid.Add(rb);
@@ -61,9 +58,9 @@ namespace Duality_
             ListBox listBox = new ListBox()
             {
                 MultiSelection = true,
-                Cell = new GridPanel.Cell()
+                Cell = new CellInfo()
                 {
-                    Row = grid.Rows.Length - 1,
+                    Row = grid.Rows.Count() - 1,
                     ColSpan = 2
                 }
             };
@@ -74,7 +71,7 @@ namespace Duality_
             // Vertical stack
             StackPanel stackV = new StackPanel()
             {
-                Docking = DockPanel.Dock.Right,
+                Docking = Dock.Right,
                 Direction = Direction.UpToDown,
                 Margin = new Border(5),
                 Size = new Size(200)
@@ -83,48 +80,59 @@ namespace Duality_
             // Buttons to change skin.
             // Notice: once you change skin, you lose all the preferences you set in this one
             // Supported but not that useful IMHO
-            stackV.Add(new Button()
+            Button btnLightSkin = new Button()
             {
                 Text = "Apply Light Skin",
-                Size = new Size(30),
-                MouseButtonEventHandler = (sender, e) =>
-                {
+                Size = new Size(30)
+            };
+            btnLightSkin.OnMouseButton += (sender, args) =>
+            {
+                if (args.IsPressed && args.Button == Duality.Input.MouseButton.Left)
                     root.ApplySkin(Skin.YAUI_ROUNDED);
-                }
-            });
-            stackV.Add(new Separator() { Size = new Size(5) });
-            stackV.Add(new Button()
+            };
+
+            Button btnDarkSkin = new Button()
             {
                 Text = "Apply Dark Skin",
-                Size = new Size(30),
-                MouseButtonEventHandler = (sender, e) =>
-                {
+                Size = new Size(30)
+            };
+            btnDarkSkin.OnMouseButton += (sender, args) =>
+            {
+                if (args.IsPressed && args.Button == Duality.Input.MouseButton.Left)
                     root.ApplySkin(Skin.YAUI_DARK);
-                }
-            });
-            stackV.Add(new Separator() { Size = new Size(5) });
-            stackV.Add(new Button()
+            };
+
+            Button btnFathomsSkin = new Button()
             {
                 Text = "Apply Fathoms Skin",
-                Size = new Size(30),
-                MouseButtonEventHandler = (sender, e) =>
-                {
+                Size = new Size(30)
+            };
+            btnFathomsSkin.OnMouseButton += (sender, args) =>
+            {
+                if (args.IsPressed && args.Button == Duality.Input.MouseButton.Left)
                     root.ApplySkin(Skin.YAUI_FATHOMS);
-                }
-            });
-            
+            };
+
+            stackV.Add(btnLightSkin);
+            stackV.Add(new Separator() { Size = new Size(5) });
+            stackV.Add(btnDarkSkin);
+            stackV.Add(new Separator() { Size = new Size(5) });
+            stackV.Add(btnFathomsSkin);
+
             // Some textboxes now.. disabled, enabled and password
             stackV.Add(new Separator() { Size = new Size(15) });
-            TextBox textBoxDisabled = new TextBox() { 
+            TextBox textBoxDisabled = new TextBox()
+            {
                 Text = "This is disabled.. :(",
-                Size = new Size(30) ,
+                Size = new Size(30),
                 Status = Control.ControlStatus.Disabled,
             };
-            textBoxDisabled.TextConfiguration = textBoxDisabled.TextConfiguration.Clone();
             textBoxDisabled.TextConfiguration.Alignment = Alignment.Right;
+
             stackV.Add(textBoxDisabled);
             stackV.Add(new Separator() { Size = new Size(5) });
-            TextBox textBox = new TextBox() { 
+            TextBox textBox = new TextBox()
+            {
                 Text = "This is not :)",
                 Size = new Size(30)
             };
@@ -144,32 +152,31 @@ namespace Duality_
             // Auto-increasing progress bar
             ProgressBar pBar = new ProgressBar()
             {
-                Size = new Size(30),
-                UpdateHandler = (sender, ms) =>
-                {
-                    ProgressBar p = sender as ProgressBar;
-                    p.Value += (ms / 1000 / 10);
-                    if (p.Value == 1) p.Value = 0;
-
-                    p.Text = String.Format("Restart in {0:0}...", (1 - p.Value) * 10);
-                }
+                Size = new Size(30)
             };
-            pBar.TextConfiguration = pBar.TextConfiguration.Clone();
             pBar.TextConfiguration.Alignment = Alignment.Center;
+            pBar.OnGameUpdate += (sender, lastDeltaMs) =>
+            {
+                ProgressBar p = sender as ProgressBar;
+                p.Value += (lastDeltaMs / 1000 / 10);
+                if (p.Value == 1) p.Value = 0;
+
+                p.Text = String.Format("Restart in {0:0}...", (1 - p.Value) * 10);
+            };
             stackV.Add(pBar);
             stackV.Add(new Separator() { Size = new Size(15) });
 
             // A textblock
             stackV.Add(new TextBlock()
-                {
-                    Size = new Size(80),
-                    Text = "Text/nNewLine/nAnd Another"
-                });
+            {
+                Size = new Size(80),
+                Text = "Text/nNewLine/nAnd Another"
+            });
 
             // Horizontal stack...
             StackPanel stackH = new StackPanel()
             {
-                Docking = DockPanel.Dock.Bottom,
+                Docking = Dock.Bottom,
                 Direction = Direction.LeftToRight,
                 Margin = new Border(5),
                 Size = new Size(80)
@@ -184,7 +191,6 @@ namespace Duality_
                     Size = new Size(120)
                 };
 
-                b.TextConfiguration = b.TextConfiguration.Clone();
                 b.TextConfiguration.Alignment = Alignment.Right;
 
                 stackH.Add(b);
@@ -203,18 +209,17 @@ namespace Duality_
             ProgressBar vBar = new ProgressBar()
             {
                 Size = new Size(40),
-                UpdateHandler = (sender, ms) =>
+            };
+            vBar.ProgressConfiguration.Direction = Direction.DownToUp;
+            vBar.OnGameUpdate += (sender, lastDeltaMs) =>
+            {
+                if (stopAndGo.Toggled)
                 {
-                    if (stopAndGo.Toggled)
-                    {
-                        ProgressBar p = sender as ProgressBar;
-                        p.Value += (ms / 1000 / 8); // takes 8 seconds to fill
-                        if (p.Value == 1) p.Value = 0;
-                    }
+                    ProgressBar p = sender as ProgressBar;
+                    p.Value += (lastDeltaMs / 1000 / 8); // takes 8 seconds to fill
+                    if (p.Value == 1) p.Value = 0;
                 }
             };
-            vBar.ProgressConfiguration = vBar.ProgressConfiguration.Clone();
-            vBar.ProgressConfiguration.Direction = Direction.DownToUp;
 
             stackH.Add(vBar);
 
@@ -222,19 +227,19 @@ namespace Duality_
             DockPanel central = new DockPanel();
             CanvasPanel canvas = new CanvasPanel();
 
-            HorizontalScrollBar hScrollBar = new HorizontalScrollBar()
+            HorizontalScrollBar hScrollBar = new HorizontalScrollBar();
+            hScrollBar.OnValueChange += (sender, previous, current) =>
             {
-                ValueChangedEventHandler = (sender, e) => {
-                    canvas.Offset.X = -(sender.Value * 2);
-                }
+                canvas.Offset.X = -(sender.Value * 2);
             };
 
             VerticalScrollBar vScrollBar = new VerticalScrollBar()
             {
-                Docking = DockPanel.Dock.Right,
-                ValueChangedEventHandler = (sender, e) => {
-                    canvas.Offset.Y = -(sender.Value * 2);
-                }
+                Docking = Dock.Right
+            };
+            vScrollBar.OnValueChange += (sender, previous, current) =>
+            {
+                canvas.Offset.Y = -(sender.Value * 2);
             };
 
             // Stupid function checkbutton.. makes things move
@@ -242,24 +247,25 @@ namespace Duality_
             {
                 Size = new Size(150, 50),
                 Position = new Vector2(100, 200),
-                Text = "Checked = fun!",
-                UpdateHandler = (sender, ms) => {
-                    if((sender as CheckButton).Checked) 
-                    {
-                        bool growing = Convert.ToBoolean(sender.Tag);
+                Text = "Checked = fun!"
+            };
+            funButton.OnGameUpdate += (sender, lastDeltaMs) =>
+            {
+                if ((sender as CheckButton).Checked)
+                {
+                    bool growing = Convert.ToBoolean(sender.Tag);
 
-                        stackV.Size.X += (ms * .1f * (growing ? 1 : -1));
-                        if (stackV.Size.X > 300) sender.Tag = false;
-                        if (stackV.Size.X < 150) sender.Tag = true;
-                    }
+                    stackV.Size.X += (lastDeltaMs * .1f * (growing ? 1 : -1));
+                    if (stackV.Size.X > 300) sender.Tag = false;
+                    if (stackV.Size.X < 150) sender.Tag = true;
                 }
             };
 
             canvas.Add(funButton);
 
             // Pack it all up together
-            DockPanel cBottom = new DockPanel() { Docking = DockPanel.Dock.Bottom, Size = new Size(20) };
-            cBottom.Add(new Separator() { Docking = DockPanel.Dock.Right, Size = new Size(20) });
+            DockPanel cBottom = new DockPanel() { Docking = Dock.Bottom, Size = new Size(20) };
+            cBottom.Add(new Separator() { Docking = Dock.Right, Size = new Size(20) });
             cBottom.Add(hScrollBar);
 
             central
