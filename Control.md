@@ -22,9 +22,9 @@ Then, there are the layout properties
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **StretchToFill** - if set to _true_ (default value), lets the Control take all the available space in its assigned layout slot.
 
 In addition to properties, there are a number of events that can be subscribed to:
-* ![Event](https://github.com/SirePi/fatcow/raw/master/lightning.png) **OnGameUpdate**(Control control, float msFrame) - called on every frame.
-* ![Event](https://github.com/SirePi/fatcow/raw/master/lightning.png) **OnStatusChange**(Control control, ControlStatus previousValue, ControlStatus newValue)
-* ![Event](https://github.com/SirePi/fatcow/raw/master/lightning.png) **OnVisibilityChange**(Control control, ControlVisibility previousValue, ControlVisibility newValue)
+* ![Event](https://github.com/SirePi/fatcow/raw/master/lightning.png) **OnGameUpdate(Control control, float msFrame)** - called on every frame.
+* ![Event](https://github.com/SirePi/fatcow/raw/master/lightning.png) **OnStatusChange(Control control, ControlStatus previousValue, ControlStatus newValue)**
+* ![Event](https://github.com/SirePi/fatcow/raw/master/lightning.png) **OnVisibilityChange(Control control, ControlVisibility previousValue, ControlVisibility newValue)**
 
 Finally, virtual methods that can be overridden if desierd:
 * ![Method](https://github.com/SirePi/fatcow/raw/master/box_closed.png) **OnMouseEnterEvent** - when the mouse enters the Control's area.
