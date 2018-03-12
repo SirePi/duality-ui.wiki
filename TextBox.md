@@ -1,4 +1,4 @@
-A TextBox is a control that accepts keyboard input and is used to input short strings such as names and similar. **Derives from** [[Control]].
+A TextBox is a control that accepts keyboard input and is used to input short strings such as names and similar. **Derives from** [[InteractiveControl]].
 
 In addition to the Control's base properties and delegates, it also exposes:
 * ![Property](https://github.com/SirePi/fatcow/raw/master/wrench_orange.png) **Text**  - the current value of the TextBox .
